@@ -1,0 +1,5 @@
+{
+    "include_paths": ["blind_prompt_kit/**/*.py"],
+    "fail_on_missing_docstring": false,
+    "parser": "google"
+}

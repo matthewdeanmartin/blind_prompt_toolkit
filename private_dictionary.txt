@@ -1,0 +1,32 @@
+# Private dictionary for codespell / pylint spell checker
+# One word per line — words that are correct but not in the standard dictionary.
+
+# Project-specific terms
+BlindIO
+ConsoleIO
+ChoiceInput
+EnumInput
+MultiSelectInput
+FreeTextInput
+LargeTextInput
+IntegerInput
+DecimalInput
+NumberRangeInput
+YesNoInput
+DateRangeInput
+DateTimeInput
+DurationInput
+KeyValueViewer
+ListViewer
+LongTextReader
+SearchResultsViewer
+TableViewer
+TextDisplay
+TreeNavigator
+FilePicker
+SequentialForm
+NonlinearForm
+VerbosityController
+InteractionCancelled
+StepBack
+StepSkip
