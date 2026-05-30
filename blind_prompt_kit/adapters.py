@@ -25,17 +25,17 @@ class BlindIO(Protocol):
 
 @dataclass
 class ConsoleIO:
-    """Default terminal I/O adapter that depends only on tuochat.cli.io."""
+    """Default terminal I/O adapter."""
 
     def prompt(self, prompt: str, *, secret: bool = False) -> str:
         """Read a line of input."""
-        from tuochat.cli.io import read_prompt
+        from blind_prompt_kit.io import read_prompt
 
         return read_prompt(prompt, secret=secret)
 
     def prompt_multiline(self, prompt: str) -> str | None:
         """Read multiline input when the current backend supports it."""
-        from tuochat.cli.io import get_backend
+        from blind_prompt_kit.io import get_backend
 
         backend = get_backend()
         multiline_reader = getattr(backend, "read_multiline", None)
@@ -54,7 +54,7 @@ class ConsoleIO:
     @property
     def supports_multiline(self) -> bool:
         """Report whether multiline entry is available."""
-        from tuochat.cli.io import get_backend
+        from blind_prompt_kit.io import get_backend
 
         backend = get_backend()
         return bool(getattr(backend, "supports_multiline", False))

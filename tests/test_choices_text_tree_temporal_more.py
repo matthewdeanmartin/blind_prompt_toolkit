@@ -6,11 +6,11 @@ from datetime import date, timedelta
 
 import pytest
 
-from tuochat.cli.blind_prompt_kit import Choice, ChoiceInput, EnumInput, InteractionContext, MultiSelectInput
-from tuochat.cli.blind_prompt_kit.models import TreeNode
-from tuochat.cli.blind_prompt_kit.temporal import DateInput, DurationInput, TimeInput, parse_date_text
-from tuochat.cli.blind_prompt_kit.text import FreeTextInput, LargeTextInput
-from tuochat.cli.blind_prompt_kit.tree import FilePicker, TreeNavigator
+from blind_prompt_kit import Choice, ChoiceInput, EnumInput, InteractionContext, MultiSelectInput
+from blind_prompt_kit.models import TreeNode
+from blind_prompt_kit.temporal import DateInput, DurationInput, TimeInput, parse_date_text
+from blind_prompt_kit.text import FreeTextInput, LargeTextInput
+from blind_prompt_kit.tree import FilePicker, TreeNavigator
 
 from .test_support import FakeIO
 

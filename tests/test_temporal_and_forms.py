@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from datetime import date
 
-from tuochat.cli.blind_prompt_kit import DateInput, FormField, InteractionContext, SequentialForm
-from tuochat.cli.blind_prompt_kit.exceptions import StepBack
+from blind_prompt_kit import DateInput, FormField, InteractionContext, SequentialForm
+from blind_prompt_kit.exceptions import StepBack
 
 from .test_support import FakeIO, ScriptedComponent
 

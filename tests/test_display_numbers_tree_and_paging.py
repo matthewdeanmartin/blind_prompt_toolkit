@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from decimal import Decimal
 
-from tuochat.cli.blind_prompt_kit import (
+from blind_prompt_kit import (
     InteractionContext,
     KeyValueViewer,
     ListViewer,
@@ -17,10 +17,10 @@ from tuochat.cli.blind_prompt_kit import (
     TreeNavigator,
     TreeNode,
 )
-from tuochat.cli.blind_prompt_kit.models import FilePick
-from tuochat.cli.blind_prompt_kit.numbers import DecimalInput, IntegerInput, YesNoInput, render_decimal
-from tuochat.cli.blind_prompt_kit.pagination import Pager
-from tuochat.cli.blind_prompt_kit.tree import FilePicker
+from blind_prompt_kit.models import FilePick
+from blind_prompt_kit.numbers import DecimalInput, IntegerInput, YesNoInput, render_decimal
+from blind_prompt_kit.pagination import Pager
+from blind_prompt_kit.tree import FilePicker
 
 from .test_support import FakeIO
 

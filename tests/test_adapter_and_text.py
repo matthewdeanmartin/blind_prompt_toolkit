@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from tuochat.cli.blind_prompt_kit import ConsoleIO, FreeTextInput, InteractionContext, LargeTextInput
-from tuochat.cli.io import prompt_handler
+from blind_prompt_kit import ConsoleIO, FreeTextInput, InteractionContext, LargeTextInput
+from blind_prompt_kit.io import prompt_handler
 
 from .test_support import FakeIO
 

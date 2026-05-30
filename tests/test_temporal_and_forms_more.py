@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from datetime import date, datetime, time, timedelta
 
-from tuochat.cli.blind_prompt_kit import DateRangeInput, DateTimeInput, DurationInput, FormField, InteractionContext
-from tuochat.cli.blind_prompt_kit.forms import NonlinearForm, SequentialForm, Wizard, WizardSection
-from tuochat.cli.blind_prompt_kit.temporal import (
+from blind_prompt_kit import DateRangeInput, DateTimeInput, DurationInput, FormField, InteractionContext
+from blind_prompt_kit.forms import NonlinearForm, SequentialForm, Wizard, WizardSection
+from blind_prompt_kit.temporal import (
     parse_date_text,
     parse_duration_text,
     parse_time_text,

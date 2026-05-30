@@ -1,1 +1,1 @@
-"""Tests for tuochat.cli.blind_prompt_kit."""
+"""Tests for blind_prompt_kit."""

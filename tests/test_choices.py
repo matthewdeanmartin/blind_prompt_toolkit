@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from tuochat.cli.blind_prompt_kit import ChoiceInput, InteractionContext, MultiSelectInput
+from blind_prompt_kit import ChoiceInput, InteractionContext, MultiSelectInput
 
 from .test_support import FakeIO
 

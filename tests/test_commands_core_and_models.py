@@ -8,13 +8,13 @@ from types import SimpleNamespace
 
 import pytest
 
-import tuochat.cli.io as io_module
-from tuochat.cli.blind_prompt_kit import Choice, ConsoleIO, InteractionContext, SummaryField, TableColumn, Verbosity
-from tuochat.cli.blind_prompt_kit.commands import Command, parse_command, parse_literal_text, parse_yes_no
-from tuochat.cli.blind_prompt_kit.core import PromptFrame
-from tuochat.cli.blind_prompt_kit.exceptions import InteractionCancelled, StepBack, StepSkip
-from tuochat.cli.blind_prompt_kit.models import DateRange, NumberRange, render_date_value
-from tuochat.cli.blind_prompt_kit.verbosity import VerbosityController
+import blind_prompt_kit.io as io_module
+from blind_prompt_kit import Choice, ConsoleIO, InteractionContext, SummaryField, TableColumn, Verbosity
+from blind_prompt_kit.commands import Command, parse_command, parse_literal_text, parse_yes_no
+from blind_prompt_kit.core import PromptFrame
+from blind_prompt_kit.exceptions import InteractionCancelled, StepBack, StepSkip
+from blind_prompt_kit.models import DateRange, NumberRange, render_date_value
+from blind_prompt_kit.verbosity import VerbosityController
 
 from .test_support import FakeIO
 
