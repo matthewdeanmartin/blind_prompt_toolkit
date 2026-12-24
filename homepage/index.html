@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blind Prompt Toolkit | Screen reader friendly Python prompts</title>
+    <meta
+      name="description"
+      content="Build linear terminal forms and text prompts for blind users in Python. Try a yes or no question, request help and repeat instructions with typed commands."
+    />
+    <link rel="canonical" href="https://matthewdeanmartin.github.io/blind_prompt_toolkit/" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="sitemap" type="application/xml" href="sitemap.xml" />
+    <meta property="og:title" content="Blind Prompt Toolkit | Screen reader friendly Python prompts" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://matthewdeanmartin.github.io/blind_prompt_toolkit/" />
+    <meta
+      property="og:description"
+      content="Build linear terminal forms and text prompts for blind users in Python. Try a yes or no question, request help and repeat instructions with typed commands."
+    />
+    <meta
+      property="og:image"
+      content="https://matthewdeanmartin.github.io/blind_prompt_toolkit/preview.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="Blind Prompt Toolkit | Screen reader friendly Python prompts"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "blind_prompt_toolkit",
+        "url": "https://matthewdeanmartin.github.io/blind_prompt_toolkit/",
+        "description": "Build linear terminal forms and text prompts for blind users in Python. Try a yes or no question, request help and repeat instructions with typed commands.",
+        "programmingLanguage": "Python",
+        "codeRepository": "https://github.com/matthewdeanmartin/blind_prompt_toolkit",
+        "author": { "@type": "Person", "name": "Matthew Dean Martin" }
+      }
+    </script>
+    <link rel="stylesheet" href="homepage.css" />
+    <script>
+      const root = document.documentElement;
+      try {
+        for (const key of ["theme", "mode"])
+          root.dataset[key] = localStorage.getItem("blind_prompt_toolkit:" + key) || "";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <strong
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 40 40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M5 16v8m6-15v22m6-26v30m6-23v16m6-20v24m6-16v8" /></svg
+        >blind_prompt_toolkit</strong
+      >
+      <nav aria-label="Project">
+        <a href="https://github.com/matthewdeanmartin/blind_prompt_toolkit/tree/main/blind_prompt_kit"
+          >Guide</a
+        ><a href="https://github.com/matthewdeanmartin/blind_prompt_toolkit">GitHub</a>
+      </nav>
+      <div hidden id="display">
+        <label
+          >Theme
+          <select id="theme">
+            <option value="default">Royal</option>
+            <option value="alt">Aubergine</option>
+          </select></label
+        >
+        <div role="radiogroup" aria-label="Color mode" class="modes">
+          <label title="Follow browser preference"
+            ><input type="radio" name="mode" value="auto" aria-label="Browser preference" /><span
+              ><svg
+                aria-hidden="true"
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              >
+                <path d="M3 4h18v13H3zM12 17v4m-5 0h10" /></svg
+              >Browser</span
+            ></label
+          ><label title="Use light colors"
+            ><input type="radio" name="mode" value="light" aria-label="Light" /><span
+              ><svg
+                aria-hidden="true"
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M12 7a5 5 0 1 0 .01 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"
+                /></svg
+              >Light</span
+            ></label
+          ><label title="Use dark colors"
+            ><input type="radio" name="mode" value="dark" aria-label="Dark" /><span
+              ><svg
+                aria-hidden="true"
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              >
+                <path d="M21 14A9 9 0 0 1 10 3a9.3 9.3 0 1 0 11 11Z" /></svg
+              >Dark</span
+            ></label
+          >
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section>
+        <small>Blind Prompt Toolkit · Python 3.10+ · Alpha</small>
+        <h1>Terminal prompts you can <em>read one line at a time.</em></h1>
+        <p>
+          Build forms for people who use screen readers. Ask one question, accept a typed answer and let
+          the reader repeat a prompt or ask for help without losing their place.
+        </p>
+        <a href="#example">Jump to the Python example</a>
+      </section>
+      <h2>Try a sample question</h2>
+      <form>
+        <label for="answer">Save a draft? Type yes, no, help or repeat.</label>
+        <div><input id="answer" autocomplete="off" required /><button>Submit answer</button></div>
+        <p role="status">This practice prompt runs in your browser. It saves nothing.</p>
+      </form>
+      <script>
+        const form = document.querySelector("form");
+        form.onsubmit = (event) => {
+          event.preventDefault();
+          const box = document.getElementById("answer");
+          const replies = new Map([
+            ["yes", "You chose to save a draft."],
+            ["no", "You chose to discard the draft."],
+            ["help", "Yes keeps a draft. No discards it. Try either answer."],
+            ["repeat", "Save a draft? Type yes, no, help or repeat."],
+          ]);
+          form.querySelector("[role=status]").textContent =
+            replies.get(box.value.trim().toLowerCase()) ||
+            "Unrecognized answer. Type yes, no, help or repeat.";
+          box.value = "";
+          box.focus();
+        };
+      </script>
+      <section id="example">
+        <h2>Ask the question in Python</h2>
+        <p>
+          From a checkout, run <code>uv sync</code> and use the <code>blind_prompt_kit</code> import in a
+          script.
+        </p>
+        <pre><code>from blind_prompt_kit import InteractionContext, YesNoInput
+
+question = YesNoInput(
+    "Save a draft?",
+    help_text="Yes keeps a draft. No discards it.",
+)
+save = question.run(InteractionContext())</code></pre>
+        <p>
+          The library also includes forms, file pickers and table readers. Compatibility with
+          prompt-toolkit is a project goal.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <a href="https://github.com/matthewdeanmartin/blind_prompt_toolkit/tree/main/docs">Project notes</a
+      ><a href="https://github.com/matthewdeanmartin/blind_prompt_toolkit">GitHub</a
+      ><a href="sitemap.xml">Sitemap</a>
+    </footer>
+    <script>
+      for (const input of document.querySelectorAll("#display select, #display input")) {
+        const key = input.name || input.id;
+        if (key === "mode") input.checked = input.value === (root.dataset.mode || "auto");
+        else if (root.dataset[key]) input.value = root.dataset[key];
+        input.onchange = () => {
+          root.dataset[key] = input.value;
+          try {
+            localStorage.setItem("blind_prompt_toolkit:" + key, input.value);
+          } catch {}
+        };
+      }
+      document.getElementById("display").hidden = false;
+    </script>
+  </body>
+</html>
