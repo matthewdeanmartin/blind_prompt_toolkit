@@ -28,7 +28,7 @@ dependencies = []
 Repository = "https://github.com/matthewdeanmartin/blind_prompt_toolkit"
 Documentation = "https://blind-prompt-toolkit.readthedocs.io/en/latest/"
 Changelog = "https://github.com/matthewdeanmartin/blind_prompt_toolkit/blob/main/CHANGELOG.md"
-homepage = "https://github.com/matthewdeanmartin/blind_prompt_toolkit"
+homepage = "https://matthewdeanmartin.github.io/blind_prompt_toolkit/"
 issues = "https://github.com/matthewdeanmartin/blind_prompt_toolkit/issues/"
 
 [build-system]
